@@ -1,0 +1,17 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+
+# Python & PyInstaller
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+*.spec
+user_data/

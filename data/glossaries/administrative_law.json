@@ -1,0 +1,33 @@
+{
+  "branch_id": "administrative_law",
+  "branch_name_ar": "القانون الإداري",
+  "terms": [
+    {"fr": "acte administratif unilatéral", "ar": "القرار الإداري المنفرد"},
+    {"fr": "contrat administratif", "ar": "العقد الإداري"},
+    {"fr": "marché public", "ar": "الصفقة العمومية"},
+    {"fr": "service public", "ar": "المرفق العام"},
+    {"fr": "police administrative", "ar": "الضبط الإداري"},
+    {"fr": "recours pour excès de pouvoir", "ar": "الطعن لتجاوز السلطة"},
+    {"fr": "recours de plein contentieux", "ar": "قضاء التعويض الشامل"},
+    {"fr": "détournement de pouvoir", "ar": "الانحراف في استعمال السلطة"},
+    {"fr": "vice de forme", "ar": "عيب الشكل"},
+    {"fr": "incompétence", "ar": "عيب عدم الاختصاص"},
+    {"fr": "principe de légalité", "ar": "مبدأ المشروعية"},
+    {"fr": "prérogatives de puissance publique", "ar": "امتيازات السلطة العامة"},
+    {"fr": "domaine public", "ar": "الملك العمومي"},
+    {"fr": "domaine privé de l'État", "ar": "الملك الخاص للدولة"},
+    {"fr": "expropriation pour cause d'utilité publique", "ar": "نزع الملكية من أجل المنفعة العامة"},
+    {"fr": "décentralisation", "ar": "اللامركزية"},
+    {"fr": "déconcentration", "ar": "عدم التركيز الإداري"},
+    {"fr": "collectivité territoriale", "ar": "الجماعة الترابية"},
+    {"fr": "tutelle administrative", "ar": "الوصاية الإدارية"},
+    {"fr": "responsabilité administrative", "ar": "المسؤولية الإدارية"},
+    {"fr": "faute de service", "ar": "الخطأ المرفقي"},
+    {"fr": "faute personnelle", "ar": "الخطأ الشخصي"},
+    {"fr": "fonctionnaire public", "ar": "الموظف العمومي"},
+    {"fr": "concession de service public", "ar": "امتياز المرفق العام"},
+    {"fr": "exécution d'office", "ar": "التنفيذ الجبري المباشر"},
+    {"fr": "sursis à exécution", "ar": "إيقاف التنفيذ"},
+    {"fr": "tribunal administratif", "ar": "المحكمة الإدارية"}
+  ]
+}
